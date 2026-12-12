@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2400" height="1550" viewBox="0 0 2400 1550" role="img" aria-label="机兽世界北方势力版图，包含极北七部、亡灵之都、白疆草原、北方山脉森林和狂能军塞占领区">
+<defs>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f1ead8"/><stop offset="1" stop-color="#ded2b4"/></linearGradient>
+  <pattern id="grain" width="73" height="71" patternUnits="userSpaceOnUse"><circle cx="9" cy="13" r="1.2" fill="#423b2d" opacity=".12"/><path d="M39 42l8-3M62 14l5 4" stroke="#3c413d" opacity=".12"/></pattern>
+  <pattern id="pine" width="65" height="68" patternUnits="userSpaceOnUse"><path d="M33 7 18 31h8L12 51h41L39 31h8Z" fill="none" stroke="#24443f" stroke-width="3" opacity=".38"/></pattern>
+  <pattern id="grass" width="80" height="55" patternUnits="userSpaceOnUse"><path d="m9 29 6 9 6-12m28 16 5-8 6 9" fill="none" stroke="#897e42" stroke-width="2" opacity=".25"/></pattern>
+  <symbol id="peak" viewBox="0 0 90 60"><path d="M2 57 27 8l16 28L57 20l31 37Z" fill="none" stroke="#455756" stroke-width="3"/><path d="M17 26 27 8l12 19m10 7 8-14 11 18" fill="none" stroke="#f9f7ec" stroke-width="4"/></symbol>
+  <clipPath id="map"><path d="M130 271 Q300 235 454 262 L580 246 Q719 224 856 252 Q1029 227 1130 249 Q1357 218 1512 255 Q1710 226 1842 252 Q2050 226 2262 270 L2281 446 Q2258 610 2281 760 L2270 1030 Q2307 1173 2252 1350 L2091 1365 Q1960 1345 1795 1370 L1594 1344 Q1450 1380 1290 1355 L1065 1378 Q870 1340 702 1364 L492 1340 Q270 1376 133 1344 L120 1140 Q142 952 113 760 L125 534Z"/></clipPath>
+  <style>
+    text{font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#203038}
+    .zone{stroke:#f7efda;stroke-width:8;stroke-linejoin:round;stroke-opacity:.86}
+    .border{stroke:#34434a;stroke-width:3;stroke-linejoin:round;fill:none;stroke-opacity:.74}
+    .name{font-size:37px;font-weight:800;paint-order:stroke;stroke:#f2ead6;stroke-width:6;stroke-linejoin:round}
+    .sub{font-size:22px;font-weight:650;paint-order:stroke;stroke:#f2ead6;stroke-width:4;stroke-linejoin:round}
+    .place{font-size:23px;font-weight:700;paint-order:stroke;stroke:#f4ecd9;stroke-width:4;stroke-linejoin:round}
+    .minor{font-size:18px;font-weight:650;paint-order:stroke;stroke:#f4ecd9;stroke-width:3;stroke-linejoin:round}
+    .site{fill:#282f37;stroke:#fff3d8;stroke-width:3}
+  </style>
+</defs>
+<rect width="2400" height="1550" fill="url(#paper)"/>
+<rect x="31" y="27" width="2338" height="1496" fill="none" stroke="#394950" stroke-width="3"/>
+<text x="120" y="119" font-size="66" font-weight="900">机兽世界 · 北方势力版图</text>
+<text x="124" y="166" font-size="27" fill="#5d6464">极北、冰脉、针叶林、白疆与西荒漠　｜　东征数日后的势力示意</text>
+<path d="M116 192H2285" stroke="#4b5657" stroke-width="2"/>
+<g transform="translate(2190 113)" fill="none" stroke="#32434c" stroke-width="4"><path d="M0 42V-34M-20-5 0-43 20-5"/><circle cy="-43" r="5" fill="#32434c"/></g><text x="2190" y="179" font-size="24" text-anchor="middle" font-weight="800">北</text>
+<g clip-path="url(#map)">
+  <rect x="110" y="222" width="2190" height="1180" fill="#d4d8cf"/>
+  <path d="M110 235H2290V700Q1960 628 1680 704T1110 678Q700 717 110 685Z" fill="#d6e6e7"/>
+  <path d="M110 735Q461 706 692 760T1250 752Q1605 704 1910 788T2290 760V1128H110Z" fill="#b7c5ae"/>
+  <path d="M110 985Q450 962 661 999T1260 976Q1770 951 2290 999V1400H110Z" fill="#d8c994"/>
+  <path d="M500 1020Q1000 950 1420 1006T1880 1040L1775 1380H557Z" fill="url(#grass)"/>
+  <path d="M985 742Q1360 694 1685 763T2080 810L2005 1075Q1570 979 1190 1090L955 993Z" fill="url(#pine)"/>
+
+  <!-- Far north: the two independent quasi kings, the wolf king and the dragon domain. -->
+  <path class="zone" fill="#b6c2b6" d="M145 275 380 258 555 277 625 342 612 465 527 536 363 548 222 507 138 422Z"/>
+  <path class="zone" fill="#8f9eaa" d="M600 266 788 252 1058 268 1209 335 1280 455 1187 548 1040 528 943 583 765 519 614 454 630 343Z"/>
+  <path class="zone" fill="#9790b1" d="M1246 586 1401 534 1613 516 1808 532 2022 501 2254 530 2276 662 2214 750 2259 778 2074 836 1853 794 1704 853 1475 777 1327 806 1214 706Z"/>
+  <path class="zone" fill="#8883aa" d="M1363 321 1488 302 1571 349 1602 437 1512 488 1393 454 1332 384Z"/>
+  <path class="zone" fill="#9bbdc2" d="M325 561 530 530 670 502 850 568 1034 571 1122 652 1088 774 912 824 763 781 590 846 402 770 270 697Z"/>
+  <path class="zone" fill="#8aa3bd" d="M1110 625 1226 575 1326 681 1327 806 1211 878 1093 834 1088 774Z"/>
+  <path d="M956 481 1072 466 1177 509 1227 577 1130 641 1002 613 913 566Z" fill="#dad4c2" stroke="#6c6973" stroke-dasharray="13 10" stroke-width="4"/>
+  <path d="M958 509 1048 500 1131 523" fill="none" stroke="#786b6d" stroke-width="4" stroke-dasharray="7 10"/>
+
+  <!-- Mountains and forest powers south of the seven far-north powers. -->
+  <path class="zone" fill="#a89f88" d="M210 746 402 769 590 846 557 974 393 1047 234 970 149 880Z"/>
+  <path class="zone" fill="#8c9a8a" d="M590 846 763 781 912 824 952 953 805 1072 603 1047 557 974Z"/>
+  <path class="zone" fill="#709486" d="M1327 806 1475 777 1589 836 1645 970 1505 1093 1367 1061 1211 878Z"/>
+  <path class="zone" fill="#8aa68c" d="M1589 836 1704 853 1853 794 1945 865 1886 1078 1705 1092 1645 970Z"/>
+  <path class="zone" fill="#a0b787" d="M952 953 1093 834 1211 878 1367 1061 1215 1141 1026 1109 805 1072Z"/>
+  <path class="zone" fill="#8b9b78" d="M1505 1093 1645 970 1705 1092 1641 1211 1467 1217 1367 1061Z"/>
+
+  <!-- Western desert, military fortress, White steppe, elephant frontier, wild city. -->
+  <path class="zone" fill="#c6a77e" d="M145 1000 234 970 393 1047 603 1047 614 1202 544 1361 273 1353 134 1328Z"/>
+  <path class="zone" fill="#b7a26c" d="M603 1047 805 1072 1026 1109 1042 1261 946 1361 544 1361 614 1202Z"/>
+  <path class="zone" fill="#bc8e78" d="M1026 1109 1215 1141 1367 1061 1467 1217 1641 1211 1673 1355 946 1361 1042 1261Z"/>
+  <path class="zone" fill="#92a99a" d="M1705 1092 1886 1078 1982 1182 2043 1352 1673 1355 1641 1211Z"/>
+  <path class="zone" fill="#c28063" d="M1945 865 2259 778 2281 989 2252 1350 2043 1352 1982 1182 1886 1078Z"/>
+  <path d="M740 1100 895 1082 1026 1109 1042 1261 991 1312 856 1303 745 1230Z" fill="#c7ae73" stroke="#fff1d1" stroke-width="5" stroke-dasharray="17 12"/>
+
+  <!-- Natural features and small city sites. -->
+  <path d="M170 757Q446 711 582 785T921 744" fill="none" stroke="#e9f1e6" stroke-width="15" opacity=".64"/>
+  <path d="M1223 669Q1310 716 1408 752T1636 801" fill="none" stroke="#e7f2e7" stroke-width="13" opacity=".45"/>
+  <path d="M1626 989Q1729 1016 1801 1043T1973 1078" fill="none" stroke="#4f929f" stroke-width="16" opacity=".57"/>
+  <path d="M1654 1002Q1760 1026 1828 1059T1980 1090" fill="none" stroke="#e2f2ed" stroke-width="3"/>
+  <use xlink:href="#peak" x="282" y="584" width="110" height="76" opacity=".45"/>
+  <use xlink:href="#peak" x="471" y="694" width="100" height="72" opacity=".45"/>
+  <use xlink:href="#peak" x="697" y="660" width="105" height="72" opacity=".45"/>
+  <use xlink:href="#peak" x="763" y="846" width="96" height="64" opacity=".42"/>
+  <use xlink:href="#peak" x="1110" y="714" width="90" height="60" opacity=".38"/>
+  <use xlink:href="#peak" x="1521" y="695" width="95" height="64" opacity=".38"/>
+  <rect x="115" y="230" width="2180" height="1150" fill="url(#grain)" opacity=".35"/>
+
+  <!-- Region labels. -->
+  <text class="name" x="262" y="363">雪原猛犸</text><text class="sub" x="304" y="397">猛霜岳 · 准战王</text>
+  <text class="name" x="744" y="366">极北狼尊</text><text class="sub" x="764" y="401">尊狼啸 · 战王本部</text>
+  <text class="name" x="1634" y="674" font-size="48">亡灵之都北境</text><text class="sub" x="1649" y="711">战龙皇 · 本部与八家附属向东南延展</text>
+  <text class="name" x="560" y="653">极道冰脉</text><text class="sub" x="590" y="690">熊震霄 · 准战王 · 三家附属</text>
+  <text class="sub" x="1043" y="560" text-anchor="middle">极北五家战将势力</text><text class="minor" x="1043" y="593" text-anchor="middle">具体分布待定</text>
+  <text class="place" x="1101" y="767">风雪之城</text><text class="minor" x="1120" y="793">傲长空</text>
+  <text class="place" x="248" y="869">洞熊城</text><text class="minor" x="277" y="898">熊崖铸 · 拟18级</text>
+  <text class="place" x="608" y="920">岩狼岭</text><text class="minor" x="624" y="948">狼砺川 · 拟18级</text>
+  <text class="place" x="1308" y="911">林虎城</text><text class="minor" x="1320" y="940">虎苍林 · 拟18级</text>
+  <text class="place" x="210" y="1175">沙蜥城</text><text class="minor" x="230" y="1204">蜥燧岩 · 拟18级</text>
+  <text class="place" x="1660" y="916">影豹庭</text><text class="minor" x="1679" y="943">影狩冥 · 准战王</text>
+  <text class="place" x="1076" y="991">岩角牛廷</text><text class="minor" x="1094" y="1018">野擎石 · 准战王</text>
+  <text class="place" x="1486" y="1131">巨角鹿廷</text><text class="minor" x="1503" y="1156">鹿凌峙 · 准战王</text>
+  <text x="1218" y="1094" font-size="29" font-weight="800" fill="#7b4d40" letter-spacing="8" text-anchor="middle">白疆草原</text>
+  <text class="name" x="1120" y="1229">猛角之都</text><text class="sub" x="1153" y="1261">擎犀顶 · 犀族现存实控</text>
+  <text class="name" x="642" y="1174">狂能军塞</text><text class="sub" x="670" y="1207">太冥渊 · 西来东征</text>
+  <text class="name" x="1763" y="1230">霸象山庄</text><text class="sub" x="1803" y="1260">霸象升 · 天王山对峙</text>
+  <text class="name" x="2018" y="1049">狂野之城</text><text class="sub" x="2029" y="1080">狂裂猩 · 东部纵深</text>
+
+  <circle class="site" cx="1920" cy="763" r="10"/><text class="minor" x="1940" y="773">裂风岭 · 翼蜥兽</text>
+  <circle class="site" cx="1457" cy="371" r="10"/><text class="minor" x="1477" y="380">冰狼岭 · 唯一贴近极北的龙族附属</text>
+  <circle cx="853" cy="1186" r="21" fill="#e8c978" opacity=".88"/><circle class="site" cx="853" cy="1186" r="10"/><text class="minor" x="780" y="1166">羚城</text>
+  <circle cx="891" cy="1263" r="21" fill="#e8c978" opacity=".88"/><circle class="site" cx="891" cy="1263" r="10"/><text class="minor" x="781" y="1292">穴牛山</text>
+  <circle cx="1016" cy="1302" r="21" fill="#e8c978" opacity=".88"/><circle class="site" cx="1016" cy="1302" r="10"/><text class="minor" x="1017" y="1335">北驼之都</text>
+  <circle cx="1082" cy="1276" r="21" fill="#e8c978" opacity=".88"/><circle class="site" cx="1082" cy="1276" r="10"/><text class="minor" x="1089" y="1304">开园牧场</text>
+  <text class="minor" x="763" y="1134" fill="#4e472c">四处原犀族属城 · 军塞占领</text>
+  <text class="minor" x="1820" y="1086">天王山</text>
+  <text class="minor" x="2050" y="1314">南接中部洪河</text>
+</g>
+<path d="M130 271 Q300 235 454 262 L580 246 Q719 224 856 252 Q1029 227 1130 249 Q1357 218 1512 255 Q1710 226 1842 252 Q2050 226 2262 270 L2281 446 Q2258 610 2281 760 L2270 1030 Q2307 1173 2252 1350 L2091 1365 Q1960 1345 1795 1370 L1594 1344 Q1450 1380 1290 1355 L1065 1378 Q870 1340 702 1364 L492 1340 Q270 1376 133 1344 L120 1140 Q142 952 113 760 L125 534Z" fill="none" stroke="#2b4249" stroke-width="4"/>
+<path d="M112 1401H2286" stroke="#50605d" stroke-width="2"/>
+<rect x="127" y="1430" width="32" height="24" fill="#9790b1"/><text x="172" y="1450" font-size="22">不同底色：各方领地</text>
+<rect x="535" y="1430" width="32" height="24" fill="#dad4c2" stroke="#6c6973" stroke-dasharray="5 4"/><text x="580" y="1450" font-size="22">极北五家战将势力，位置待定</text>
+<rect x="1137" y="1430" width="32" height="24" fill="#c7ae73" stroke="#736a44" stroke-dasharray="4 3"/><text x="1182" y="1450" font-size="22">军塞占领的犀族故地</text>
+<text x="2255" y="1452" font-size="21" text-anchor="end" fill="#53615e">地形、领界和新首领位置为制图暂定，不按距离比例</text>
+<text x="129" y="1500" font-size="20" fill="#58605e">白疆为地域名；擎犀顶仍是犀族宗主。龙族仅冰狼岭贴近极北；亡灵之都本部与其他附属位于本图以东、东南。</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1983" height="793" viewBox="0 0 1983 793" role="img" aria-label="北方诸域势力与道路示意图，四周均为大陆，西部为狂能军塞疆域，中部保留未公开势力，东部为亡灵之都">
+<defs>
+  <filter id="shadow" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="3"/></filter>
+  <linearGradient id="west" x1="0" x2="1"><stop stop-color="#9a6039" stop-opacity=".20"/><stop offset="1" stop-color="#aa7548" stop-opacity=".02"/></linearGradient>
+  <linearGradient id="east" x1="0" x2="1"><stop stop-color="#65507c" stop-opacity=".01"/><stop offset="1" stop-color="#5f387e" stop-opacity=".15"/></linearGradient>
+  <style>
+    text{font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif;paint-order:stroke fill;stroke:#1d2229;stroke-width:3.4;stroke-linejoin:round;fill:#fff3d7}
+    .title{font-size:38px;font-weight:900;letter-spacing:4px;stroke-width:0;fill:#f7ebcb}
+    .subtitle{font-size:17px;font-weight:650;stroke-width:0;fill:#d1e4dc}
+    .realm{font-size:35px;font-weight:900;stroke-width:5;fill:#f3e4bd}
+    .realm2{font-size:29px;font-weight:900;stroke-width:5;fill:#f3e4bd}
+    .main{font-size:23px;font-weight:850;stroke-width:4.5}
+    .minor{font-size:17px;font-weight:750;stroke-width:3.5}
+    .routeLabel{font-size:17px;font-weight:900;stroke-width:4;fill:#ffe7a8}
+    .note{font-size:16px;font-weight:650;stroke-width:0;fill:#e1e8e2}
+    .site{fill:#ffd985;stroke:#182831;stroke-width:4}
+    .key{fill:#f9f3e4;stroke:#14232e;stroke-width:4}
+    .affiliate{fill:#c8a2ee;stroke:#1f2638;stroke-width:3}
+    .route{fill:none;stroke:#fff1b1;stroke-opacity:.28;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+    .routeTop{fill:none;stroke:#d49d46;stroke-opacity:.94;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:11 8}
+    .link{fill:none;stroke:#b8dfe5;stroke-opacity:.88;stroke-width:3;stroke-dasharray:5 7;stroke-linecap:round}
+    .frontier{fill:none;stroke:#e9e0c4;stroke-opacity:.58;stroke-width:4;stroke-dasharray:6 10}
+  </style>
+</defs>
+<image x="0" y="0" width="1983" height="793" xlink:href="北方诸域地图底图-无海版-20261110.png"/>
+<!-- Broad lands, not a coastline. These transparent washes distinguish the disclosed power blocs. -->
+<path d="M0 0H670Q735 90 710 170T679 337Q668 479 713 591L650 793H0Z" fill="url(#west)"/>
+<path d="M1475 0H1983V793H1474Q1440 693 1490 591T1464 360Q1504 158 1475 0Z" fill="url(#east)"/>
+<path class="frontier" d="M678 105Q723 208 686 315T717 533Q711 668 663 746"/>
+<path class="frontier" d="M1480 104Q1437 197 1493 320T1470 544Q1440 672 1488 744"/>
+
+<!-- Major routes follow the background roads and cross only at visible passes / bridges. -->
+<path class="route" d="M0 289Q132 331 267 415Q304 449 354 419Q441 330 615 380Q775 440 909 375Q1016 329 1124 307Q1240 297 1370 376Q1500 426 1684 340Q1810 307 1983 371"/>
+<path class="routeTop" d="M0 289Q132 331 267 415Q304 449 354 419Q441 330 615 380Q775 440 909 375Q1016 329 1124 307Q1240 297 1370 376Q1500 426 1684 340Q1810 307 1983 371"/>
+<path class="route" d="M0 558Q187 569 352 629Q463 648 573 601Q715 594 878 536Q1000 485 1181 513Q1361 547 1515 611Q1744 683 1983 679"/>
+<path class="routeTop" d="M0 558Q187 569 352 629Q463 648 573 601Q715 594 878 536Q1000 485 1181 513Q1361 547 1515 611Q1744 683 1983 679"/>
+<path class="link" d="M460 155Q603 121 739 151Q911 176 1045 196Q1210 209 1401 241Q1527 215 1645 98"/>
+<path class="link" d="M340 413Q395 505 513 555M897 371Q916 446 878 535M1370 376Q1433 495 1515 611M1684 340Q1738 238 1805 125"/>
+
+<rect x="21" y="22" width="658" height="113" rx="12" fill="#10262d" opacity=".91" stroke="#a4d3ce" stroke-opacity=".62" stroke-width="2"/>
+<text class="title" x="44" y="72">北方诸域 · 大陆与路线图</text>
+<text class="subtitle" x="47" y="105">四面皆陆地　｜　城址间距与领界为阅读示意</text>
+
+<text class="realm" x="161" y="211">狂能军塞疆域</text>
+<text class="realm2" x="843" y="210">中部诸域</text>
+<text class="minor" x="869" y="241">其余势力暂未展开</text>
+<text class="realm" x="1602" y="203">亡灵之都疆域</text>
+
+<!-- Western plateau: the fortress is one center within a much larger continuous domain. -->
+<circle class="key" cx="111" cy="342" r="9"/><text class="main" x="31" y="317">狂能军塞</text>
+<circle class="site" cx="458" cy="157" r="7"/><text class="minor" x="378" y="184">开园牧场</text>
+<circle class="site" cx="453" cy="335" r="7"/><text class="minor" x="370" y="311">北驼之都</text>
+<circle class="site" cx="133" cy="532" r="7"/><text class="minor" x="52" y="507">穴牛山</text>
+<circle class="site" cx="514" cy="553" r="7"/><text class="minor" x="533" y="561">羚城</text>
+
+<!-- Known middle powers. Generous unmapped land remains between them. -->
+<circle class="key" cx="935" cy="290" r="8"/><text class="main" x="858" y="275">岩角牛庭</text>
+<circle class="key" cx="890" cy="535" r="8"/><text class="main" x="795" y="515">猛角之都</text>
+<circle class="key" cx="1039" cy="421" r="8"/><text class="main" x="1055" y="427">霸象山庄</text>
+<circle class="site" cx="1354" cy="377" r="8"/><text class="main" x="1250" y="351">影豹庭</text>
+<circle class="site" cx="1484" cy="608" r="8"/><text class="main" x="1378" y="587">巨角鹿廷</text>
+<circle class="key" cx="1528" cy="290" r="8"/><text class="main" x="1439" y="269">狂野之城</text>
+
+<!-- Northern independent city and the ice-wolf holding. -->
+<circle class="key" cx="1627" cy="97" r="8"/><text class="main" x="1481" y="88">风雪之城</text>
+<circle class="affiliate" cx="1797" cy="122" r="7"/><text class="minor" x="1810" y="129">冰狼堡</text>
+
+<!-- Eastern dragon heartland and several clearly separated subordinate sites. -->
+<circle class="key" cx="1731" cy="339" r="9"/><text class="main" x="1661" y="315">亡灵之都</text>
+<circle class="affiliate" cx="1870" cy="254" r="6"/><text class="minor" x="1779" y="236">暮翼堡</text>
+<circle class="affiliate" cx="1840" cy="489" r="6"/><text class="minor" x="1851" y="494">裂风岭</text>
+<circle class="affiliate" cx="1715" cy="608" r="6"/><text class="minor" x="1631" y="591">岩影岭</text>
+
+<text class="routeLabel" x="735" y="343">西东干道　→</text>
+<text class="routeLabel" x="1136" y="580">南线军道　→</text>
+<text class="routeLabel" x="1087" y="175">北岭关道　→</text>
+
+<rect x="20" y="735" width="1943" height="43" rx="7" fill="#10232c" opacity=".88" stroke="#9dcacb" stroke-opacity=".5"/>
+<circle class="key" cx="42" cy="756" r="6"/><text class="note" x="58" y="763">主城</text>
+<circle class="site" cx="142" cy="756" r="6"/><text class="note" x="159" y="763">已公开据点</text>
+<circle class="affiliate" cx="297" cy="756" r="6"/><text class="note" x="314" y="763">亡灵之都附属驻地</text>
+<path class="routeTop" d="M535 756H591"/><text class="note" x="607" y="763">主要通路</text>
+<text class="note" x="1935" y="763" text-anchor="end">仅标部分已公开城址；道路继续通向画面之外</text>
+</svg>
