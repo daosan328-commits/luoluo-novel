@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2700" height="2020" viewBox="0 0 2700 2020" role="img" aria-label="猛兽族生态区与接壤总图，示意工作稿">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1d29"/>
+      <stop offset="1" stop-color="#13232b"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop offset="0" stop-color="#536f80"/>
+      <stop offset="1" stop-color="#395565"/>
+    </linearGradient>
+    <linearGradient id="river" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e9eb5"/>
+      <stop offset="0.5" stop-color="#287d9d"/>
+      <stop offset="1" stop-color="#246a8b"/>
+    </linearGradient>
+    <pattern id="pine" width="46" height="45" patternUnits="userSpaceOnUse">
+      <path d="M23 5 L11 30 L35 30 Z M23 22 V42" fill="none" stroke="#b3d6bc" stroke-width="2" opacity=".26"/>
+    </pattern>
+    <pattern id="leaf" width="58" height="55" patternUnits="userSpaceOnUse">
+      <path d="M28 10 Q5 19 24 35 Q49 30 45 13 Q34 10 28 10Z M24 35 L34 21" fill="none" stroke="#b5d8b5" stroke-width="2" opacity=".24"/>
+    </pattern>
+    <pattern id="dunes" width="58" height="44" patternUnits="userSpaceOnUse">
+      <path d="M0 31 Q16 14 30 31 T60 31" fill="none" stroke="#edd9a3" stroke-width="2" opacity=".24"/>
+    </pattern>
+    <pattern id="rocks" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M6 30 L17 13 L31 33 Z M34 17 L41 9 L47 22" fill="none" stroke="#b8beb1" stroke-width="2" opacity=".22"/>
+    </pattern>
+    <pattern id="snow" width="48" height="48" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="11" r="2" fill="#dceaf0" opacity=".4"/>
+      <circle cx="35" cy="34" r="2" fill="#dceaf0" opacity=".3"/>
+      <path d="M27 8 L35 8 M31 4 L31 12" stroke="#dceaf0" stroke-width="1.5" opacity=".35"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#07131a" flood-opacity=".5"/>
+    </filter>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #f5f4e8; }
+      .title { font-size: 66px; font-weight: 800; letter-spacing: 7px; }
+      .subtitle { font-size: 26px; fill: #a9c4ca; letter-spacing: 2px; }
+      .band { font-size: 25px; fill: #f3e7bc; letter-spacing: 3px; font-weight: 700; }
+      .name { font-size: 36px; font-weight: 800; paint-order: stroke; stroke: #15232a; stroke-width: 4px; }
+      .smallname { font-size: 29px; font-weight: 800; paint-order: stroke; stroke: #15232a; stroke-width: 3px; }
+      .desc { font-size: 23px; fill: #e9e1cf; }
+      .tiny { font-size: 20px; fill: #d5e0d9; }
+      .tag { font-size: 19px; font-weight: 800; letter-spacing: 1px; }
+      .zone { stroke: #d1d6c4; stroke-width: 3; stroke-linejoin: round; filter: url(#shadow); }
+      .firm { stroke: #d8e0d4; stroke-width: 3; }
+      .draft { stroke: #ead49b; stroke-width: 3; stroke-dasharray: 14 10; }
+      .war { fill: #71343d; }
+      .quasi { fill: #915b3d; }
+      .machine { fill: #2c647c; }
+      .local { fill: #3e574e; }
+      .forest { fill: #235d4c; }
+      .callout { fill: #122c36; stroke: #99b4b3; stroke-width: 2; }
+      .line { fill: none; stroke: #e6d9a6; stroke-width: 4; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <rect width="2700" height="2020" fill="url(#bg)"/>
+  <path d="M60 126 H2640" stroke="#7aa3a8" stroke-width="2" opacity=".5"/>
+  <text x="88" y="84" class="title">猛兽族生态区与接壤总图</text>
+  <text x="90" y="119" class="subtitle">九霄 · 地理与政治关系示意　｜　非比例地图，虚线与〔拟〕均为补全提案</text>
+  <text x="2578" y="78" text-anchor="end" class="subtitle">北 ↑　东 →</text>
+
+  <!-- 地形底色，不表示政权占有。 -->
+  <rect x="80" y="165" width="2540" height="1600" rx="32" fill="#31463d" stroke="#83928b" stroke-width="4"/>
+  <path d="M90 180 H2610 V500 Q1940 500 1500 475 Q930 455 90 610 Z" fill="url(#ice)" opacity=".93"/>
+  <path d="M90 180 H2610 V500 Q1940 500 1500 475 Q930 455 90 610 Z" fill="url(#snow)"/>
+  <path d="M90 520 Q720 400 1210 505 L1430 800 L810 900 L90 845 Z" fill="#365a47" opacity=".9"/>
+  <path d="M90 520 Q720 400 1210 505 L1430 800 L810 900 L90 845 Z" fill="url(#pine)"/>
+  <path d="M90 625 L535 625 L620 1205 L90 1260 Z" fill="#836646" opacity=".9"/>
+  <path d="M90 625 L535 625 L620 1205 L90 1260 Z" fill="url(#dunes)"/>
+  <path d="M800 875 L1710 810 L1720 1235 L700 1225 Z" fill="#5b5d48"/>
+  <path d="M800 875 L1710 810 L1720 1235 L700 1225 Z" fill="url(#rocks)"/>
+  <path d="M125 1308 L2590 1308 L2590 1750 L125 1750 Z" fill="#245a4a"/>
+  <path d="M125 1308 L2590 1308 L2590 1750 L125 1750 Z" fill="url(#leaf)"/>
+  <text x="370" y="274" text-anchor="middle" class="band">极北冻原</text>
+
+  <!-- 极北两大战王；版图几何为拟定。 -->
+  <path class="zone war firm" d="M900 205 H1700 L1730 440 L1460 475 L1200 475 L900 445 Z"/>
+  <path class="zone war firm" d="M1700 205 H2590 V520 L2295 500 L2115 505 L1730 440 Z"/>
+  <text x="1295" y="278" text-anchor="middle" class="name">极北狼尊</text>
+  <text x="1295" y="316" text-anchor="middle" class="desc">尊狼啸 · 20级 · 极北狼族本部</text>
+  <text x="1295" y="351" text-anchor="middle" class="tiny">征伐至少七部，归附进度未定</text>
+  <text x="2165" y="295" text-anchor="middle" class="name">亡灵之都</text>
+  <text x="2165" y="333" text-anchor="middle" class="desc">战龙皇 · 20级 · 九家附属</text>
+  <text x="2165" y="368" text-anchor="middle" class="tiny">龙神族三卫 / 冰狼兽属龙</text>
+
+  <!-- 北境针叶林：多股独立势力与附属并存。 -->
+  <path class="zone quasi firm" d="M145 360 L625 337 L625 651 L145 661 Z"/>
+  <path class="zone quasi draft" d="M625 337 L900 350 L900 645 L625 651 Z"/>
+  <path class="zone quasi draft" d="M900 475 L1190 475 L1190 725 L900 725 Z"/>
+  <path class="zone quasi draft" d="M1190 475 L1450 475 L1450 725 L1190 725 Z"/>
+  <path d="M150 390 L1450 390 L1450 735 L150 735" fill="url(#pine)" opacity=".7" pointer-events="none"/>
+  <text x="385" y="473" text-anchor="middle" class="name">极道冰脉</text>
+  <text x="385" y="512" text-anchor="middle" class="desc">熊震霄 · 19级 · 三家附属</text>
+  <text x="385" y="548" text-anchor="middle" class="tiny">冰豹、冰狐已出场 · 第三家待定</text>
+  <text x="760" y="448" text-anchor="middle" class="smallname">豹庭〔拟〕</text>
+  <text x="760" y="484" text-anchor="middle" class="desc">豹系19级 · 两属已定</text>
+  <text x="1045" y="574" text-anchor="middle" class="smallname">巨角鹿势力〔拟〕</text>
+  <text x="1045" y="610" text-anchor="middle" class="tiny">鹿系19级 · 两属已定</text>
+  <text x="1320" y="574" text-anchor="middle" class="smallname">岩角牛势力〔拟〕</text>
+  <text x="1320" y="610" text-anchor="middle" class="tiny">牛系19级 · 三属已定</text>
+  <rect x="542" y="673" width="908" height="55" rx="15" class="callout"/>
+  <text x="996" y="709" text-anchor="middle" class="tiny">北方针叶林：豹庭、巨鹿、林虎、林狼、林狐、黑熊并存</text>
+
+  <!-- 北部机车边界与白疆。 -->
+  <path class="zone machine firm" d="M625 735 L900 735 L900 817 L625 817 Z"/>
+  <text x="764" y="775" text-anchor="middle" class="smallname">风雪之城</text>
+  <path class="zone war firm" d="M900 735 H1100 V817 H900 Z"/>
+  <text x="1000" y="771" text-anchor="middle" class="tiny">亡灵边防〔驻地拟〕</text>
+  <text x="1000" y="798" text-anchor="middle" class="tag">风雪直界〔已定〕</text>
+  <path class="zone machine firm" d="M542 818 L1100 818 L1100 998 L542 998 Z"/>
+  <text x="816" y="878" text-anchor="middle" class="name">狂能军塞</text>
+  <text x="816" y="916" text-anchor="middle" class="desc">太冥渊 · 20级</text>
+  <text x="816" y="948" text-anchor="middle" class="tiny">五大兵团；东征战线</text>
+  <path class="zone machine firm" d="M1100 760 L1450 760 L1450 927 L1100 927 Z"/>
+  <text x="1275" y="815" text-anchor="middle" class="smallname">犀四附属旧城</text>
+  <text x="1275" y="852" text-anchor="middle" class="desc">均已易主</text>
+  <text x="1275" y="880" text-anchor="middle" class="tiny">羚城 · 穴牛山</text>
+  <text x="1275" y="908" text-anchor="middle" class="tiny">北驼之都 · 开园牧场</text>
+  <path d="M1070 748 H1748" class="line" stroke-dasharray="15 13" opacity=".8"/>
+  <text x="1403" y="742" text-anchor="middle" class="band">白疆草原 · 多线会战区</text>
+
+  <!-- 北部巨型兽族核心。 -->
+  <path class="zone quasi firm" d="M1450 482 L1745 482 L1745 836 L1450 836 Z"/>
+  <path class="zone war firm" d="M1745 482 L2148 505 L2148 812 L1745 812 Z"/>
+  <path class="zone war firm" d="M2148 505 L2590 522 L2590 916 L2148 916 Z"/>
+  <text x="1595" y="560" text-anchor="middle" class="smallname">猛角之都</text>
+  <text x="1595" y="599" text-anchor="middle" class="desc">擎犀顶 · 19级</text>
+  <text x="1595" y="633" text-anchor="middle" class="tiny">四附属为旧制，实控另算</text>
+  <text x="1946" y="592" text-anchor="middle" class="name">霸象山庄</text>
+  <text x="1946" y="632" text-anchor="middle" class="desc">霸象升 · 20级 · 三属</text>
+  <text x="2369" y="614" text-anchor="middle" class="name">狂野之城</text>
+  <text x="2369" y="653" text-anchor="middle" class="desc">狂裂猩 · 20级 · 四属</text>
+  <text x="2369" y="689" text-anchor="middle" class="tiny">北方东缘 / 灵蛇山谷战区</text>
+  <path d="M1745 628 L1745 785" fill="none" stroke="#f0c667" stroke-width="11" stroke-dasharray="17 11"/>
+  <rect x="1605" y="758" width="280" height="47" rx="13" class="callout"/>
+  <text x="1745" y="788" text-anchor="middle" class="tiny">天王山 · 犀象争线</text>
+
+  <!-- 西荒、中部石岗与机车大城。 -->
+  <path class="zone local draft" d="M145 667 L542 667 L542 1210 L145 1237 Z"/>
+  <path d="M151 674 H537 V1200 H151 Z" fill="url(#dunes)" opacity=".65"/>
+  <text x="338" y="812" text-anchor="middle" class="name">西部荒漠</text>
+  <text x="338" y="853" text-anchor="middle" class="desc">沙蜥18〔拟〕</text>
+  <text x="338" y="889" text-anchor="middle" class="desc">沙狼17〔拟〕</text>
+  <text x="338" y="925" text-anchor="middle" class="desc">沙豹17〔拟〕</text>
+  <text x="338" y="976" text-anchor="middle" class="tiny">沙狐17独立〔拟〕</text>
+  <text x="338" y="1010" text-anchor="middle" class="tiny">沙羊等低阶族多依附</text>
+  <text x="338" y="1048" text-anchor="middle" class="tiny">军塞西侧为广阔荒漠〔已定〕</text>
+
+  <path class="zone machine firm" d="M542 998 H1100 V1214 L542 1214 Z"/>
+  <text x="821" y="1078" text-anchor="middle" class="name">千卡堡垒</text>
+  <text x="821" y="1118" text-anchor="middle" class="desc">大陆中部第一大势力</text>
+  <text x="821" y="1156" text-anchor="middle" class="tiny">中央军 / 北境军并存</text>
+  <path class="zone local draft" d="M1100 927 L1450 927 L1450 1214 H1100 Z"/>
+  <path d="M1105 932 H1445 V1208 H1105 Z" fill="url(#leaf)" opacity=".8"/>
+  <text x="1275" y="966" text-anchor="middle" class="desc">中部石岗 / 干河床</text>
+  <text x="1275" y="1003" text-anchor="middle" class="desc">中部阔叶林 / 矿带</text>
+  <text x="1275" y="1043" text-anchor="middle" class="tiny">棕熊19、林豹17、长鼻貘17〔拟〕</text>
+  <text x="1275" y="1087" text-anchor="middle" class="tiny">裂蹄原铁獠兽、赤砾城赤蜥兽已出场</text>
+  <text x="1275" y="1132" text-anchor="middle" class="tiny">各据林岭矿脉，不归一家</text>
+  <path class="zone local draft" d="M542 1214 H900 V1322 H542 Z"/>
+  <text x="721" y="1266" text-anchor="middle" class="smallname">中部草原〔拟〕</text>
+  <text x="721" y="1300" text-anchor="middle" class="tiny">野马、荒驴等地方势力</text>
+  <path class="zone machine firm" d="M1450 830 H1700 V1125 H1450 Z"/>
+  <text x="1575" y="1021" text-anchor="middle" class="smallname">圣水之都</text>
+  <text x="1575" y="1059" text-anchor="middle" class="tiny">中部第二大势力</text>
+
+  <!-- 洪河及两岸，政治边界位于河心。 -->
+  <path class="zone quasi draft" d="M1700 812 H2148 V915 H1700 Z"/>
+  <text x="1925" y="859" text-anchor="middle" class="smallname">河马势力〔拟〕</text>
+  <text x="1925" y="895" text-anchor="middle" class="tiny">19级 · 中部靠北 · 北岸</text>
+  <path d="M1700 915 H2590 V975 H1700 Z" fill="url(#river)" stroke="#b8eced" stroke-width="3"/>
+  <path d="M1700 945 H2590" fill="none" stroke="#e3f6ec" stroke-width="4" stroke-dasharray="20 14"/>
+  <text x="1940" y="939" text-anchor="middle" class="tiny">北半河道：河马</text>
+  <text x="1940" y="969" text-anchor="middle" class="tiny">南半河道：巨鳄</text>
+  <text x="2450" y="952" text-anchor="middle" class="band">洪河 →</text>
+  <path class="zone quasi draft" d="M1700 975 H2148 V1125 H1700 Z"/>
+  <text x="1925" y="1035" text-anchor="middle" class="smallname">巨鳄势力〔拟〕</text>
+  <text x="1925" y="1072" text-anchor="middle" class="tiny">19级 · 中部靠北 · 南岸</text>
+  <text x="1925" y="1105" text-anchor="middle" class="tiny">与象族刃颚附属并非同一政权</text>
+
+  <!-- 南方虎狮与能源之城。 -->
+  <path class="zone machine firm" d="M900 1214 H1450 V1322 H900 Z"/>
+  <text x="1175" y="1272" text-anchor="middle" class="smallname">能源之城</text>
+  <text x="1175" y="1304" text-anchor="middle" class="tiny">南部机车大城</text>
+  <path class="zone quasi firm" d="M1450 1125 H2148 V1322 H1450 Z"/>
+  <text x="1797" y="1191" text-anchor="middle" class="name">皇云宫</text>
+  <text x="1797" y="1155" text-anchor="middle" class="tiny">南方青山草原</text>
+  <text x="1797" y="1229" text-anchor="middle" class="desc">狂狮暴 · 19级</text>
+  <text x="1797" y="1266" text-anchor="middle" class="tiny">辖一部分黑豹族；其余附属待定</text>
+  <path class="zone war firm" d="M2148 975 H2590 V1322 H2148 Z"/>
+  <text x="2369" y="1106" text-anchor="middle" class="name">雷霆殿</text>
+  <text x="2369" y="1145" text-anchor="middle" class="desc">虎煞天 · 20级</text>
+  <text x="2369" y="1184" text-anchor="middle" class="tiny">虎系主力与多支属军</text>
+  <path d="M2148 1136 V1293" fill="none" stroke="#f0c667" stroke-width="11" stroke-dasharray="17 11"/>
+  <rect x="2037" y="1262" width="222" height="46" rx="12" class="callout"/>
+  <text x="2148" y="1293" text-anchor="middle" class="tiny">赤岩隘 · 虎狮争线</text>
+
+  <!-- 南方湿林与最南端圣骑森林是两片不同林地。 -->
+  <path d="M145 1322 H2590 V1500 H145 Z" fill="#32604b" stroke="#abc49b" stroke-width="3"/>
+  <path d="M145 1322 H2590 V1500 H145 Z" fill="url(#leaf)" opacity=".85"/>
+  <text x="1367" y="1363" text-anchor="middle" class="band">南方湿林　｜　五股兽族势力分据林谷〔拟〕</text>
+  <path d="M640 1380 V1483 M1125 1380 V1483 M1620 1380 V1483 M2110 1380 V1483" fill="none" stroke="#d0d6a8" stroke-width="3" stroke-dasharray="12 10" opacity=".8"/>
+  <text x="392" y="1433" text-anchor="middle" class="smallname">赤鬃野猪〔拟〕</text>
+  <text x="392" y="1468" text-anchor="middle" class="tiny">19级候选 · 林缘重装</text>
+  <text x="882" y="1433" text-anchor="middle" class="smallname">巨猿〔拟〕</text>
+  <text x="882" y="1468" text-anchor="middle" class="tiny">山林高谷</text>
+  <text x="1373" y="1433" text-anchor="middle" class="smallname">雨林豹〔拟〕</text>
+  <text x="1373" y="1468" text-anchor="middle" class="tiny">南方豹支</text>
+  <text x="1865" y="1433" text-anchor="middle" class="smallname">雨林狐〔拟〕</text>
+  <text x="1865" y="1468" text-anchor="middle" class="tiny">湿林岭道</text>
+  <text x="2350" y="1433" text-anchor="middle" class="smallname">森狼〔拟〕</text>
+  <text x="2350" y="1468" text-anchor="middle" class="tiny">东部林地</text>
+
+  <!-- 圣骑森林共有区：兽侧四股为提案，不把整片森林涂给一方。 -->
+  <path d="M145 1500 H2590 V1750 H145 Z" fill="#1d5849" stroke="#9bb99f" stroke-width="3"/>
+  <path d="M145 1500 H2590 V1750 H145 Z" fill="url(#leaf)" opacity=".9"/>
+  <text x="1367" y="1545" text-anchor="middle" class="band">圣骑森林　｜　机车族与猛兽族共有〔已定〕　｜　林内边界〔拟〕</text>
+  <path d="M555 1565 V1728 M945 1565 V1728 M1360 1565 V1728 M1750 1565 V1728 M2140 1565 V1728" fill="none" stroke="#c9d8b3" stroke-width="3" stroke-dasharray="12 10" opacity=".8"/>
+  <text x="350" y="1620" text-anchor="middle" class="smallname">越野车支系</text>
+  <text x="350" y="1655" text-anchor="middle" class="tiny">机车族 · 归属未定</text>
+  <text x="750" y="1620" text-anchor="middle" class="smallname">大力士家族</text>
+  <text x="750" y="1655" text-anchor="middle" class="tiny">南部林缘位置〔拟〕</text>
+  <text x="1155" y="1620" text-anchor="middle" class="smallname">玄龟势力〔拟〕</text>
+  <text x="1155" y="1655" text-anchor="middle" class="tiny">兽侧湿地</text>
+  <text x="1555" y="1620" text-anchor="middle" class="smallname">影猿势力〔拟〕</text>
+  <text x="1555" y="1655" text-anchor="middle" class="tiny">兽侧深林</text>
+  <text x="1945" y="1620" text-anchor="middle" class="smallname">森鹿势力〔拟〕</text>
+  <text x="1945" y="1655" text-anchor="middle" class="tiny">兽侧林间草甸</text>
+  <text x="2365" y="1620" text-anchor="middle" class="smallname">巨獭势力〔拟〕</text>
+  <text x="2365" y="1655" text-anchor="middle" class="tiny">兽侧水网</text>
+  <text x="1367" y="1719" text-anchor="middle" class="tiny">上列表示多股势力并存；机兽交界与林中军道留有争夺地，不把整片圣骑森林归一家</text>
+
+  <!-- 底部图例与硬设定提示。 -->
+  <path d="M70 1795 H2630" stroke="#7aa3a8" stroke-width="2" opacity=".5"/>
+  <text x="85" y="1849" class="smallname">读图规则</text>
+  <rect x="283" y="1829" width="32" height="32" fill="#71343d" stroke="#d8e0d4" stroke-width="2"/>
+  <text x="329" y="1855" class="desc">战王势力</text>
+  <rect x="528" y="1829" width="32" height="32" fill="#915b3d" stroke="#d8e0d4" stroke-width="2"/>
+  <text x="574" y="1855" class="desc">准战王势力</text>
+  <rect x="821" y="1829" width="32" height="32" fill="#2c647c" stroke="#d8e0d4" stroke-width="2"/>
+  <text x="867" y="1855" class="desc">机车族势力</text>
+  <rect x="1097" y="1829" width="32" height="32" fill="#3e574e" stroke="#ead49b" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="1143" y="1855" class="desc">地方势力提案</text>
+  <path d="M1458 1845 H1515" stroke="#e8ded0" stroke-width="4"/>
+  <text x="1527" y="1855" class="desc">已定关系所依的示意边界</text>
+  <path d="M2015 1845 H2072" stroke="#ead49b" stroke-width="4" stroke-dasharray="10 7"/>
+  <text x="2084" y="1855" class="desc">提案位置与接壤</text>
+  <text x="85" y="1897" class="tiny">已定：北方至少五股准战王级大族；犀象争天王山；犀四附属旧城（羚城、穴牛山、北驼之都、开园牧场）均已易主。</text>
+  <text x="85" y="1927" class="tiny">风雪与亡灵之都直接接界；冰熊未臣狼尊；洪河两族各据一岸、各占半河；圣骑森林机兽共有。</text>
+  <text x="85" y="1957" class="tiny">提案：豹庭、巨鹿、岩角牛、河马、巨鳄等的具体城址与邻接轮廓；西荒、南方湿林与森林内部的地方族支。等级与家数以正文及另册为准。</text>
+  <text x="2610" y="1992" text-anchor="end" class="subtitle">政治地理工作稿 · 新版底图，旧图的过时名称与疆界已撤下</text>
+</svg>
